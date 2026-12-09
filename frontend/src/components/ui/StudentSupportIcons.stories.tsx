@@ -40,10 +40,12 @@ const meta: Meta<typeof IconsShowcase> = {
   parameters: {
     layout: "centered",
   },
+  args: {
+    strokeWidth: 1.5,
+  },
   argTypes: {
     strokeWidth: {
       control: { type: "number" },
-      defaultValue: 1.5,
     },
   },
 };
@@ -51,8 +53,4 @@ const meta: Meta<typeof IconsShowcase> = {
 export default meta;
 type Story = StoryObj<typeof IconsShowcase>;
 
-export const Default: Story = {
-  args: {
-    strokeWidth: 1.5,
-  },
-};
+export const Default: Story = {};
