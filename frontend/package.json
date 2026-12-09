@@ -55,7 +55,7 @@
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "playwright": "^1.65.1",
-    "storybook": "^10.6.1",
+    "storybook": "^11.0.2",
     "tailwindcss": "^4",
     "typescript": "^6",
     "typescript-eslint": "^8.73.0",
