@@ -21,9 +21,5 @@ export const Default: Story = {};
  * This helps verify the "Mission & Vision" & "Dual-Wing" Grid Transitions from Single Column to md:grid-cols-2.
  */
 export const Mobile: Story = {
-  parameters: {
-    viewport: {
-      defaultViewport: "mobile1",
-    },
-  },
+  globals: { viewport: { value: "mobile1" } },
 };

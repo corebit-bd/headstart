@@ -23,9 +23,5 @@ export const Default: Story = {};
  * Mobile View Story to test Form Responsiveness & Padding on Smaller Devices.
  */
 export const Mobile: Story = {
-  parameters: {
-    viewport: {
-      defaultViewport: "mobile1",
-    },
-  },
+  globals: { viewport: { value: "mobile1" } },
 };

@@ -25,9 +25,5 @@ export const Default: Story = {};
  * Useful for checking the Responsiveness of the Combined Sections.
  */
 export const Mobile: Story = {
-  parameters: {
-    viewport: {
-      defaultViewport: "mobile1",
-    },
-  },
+  globals: { viewport: { value: "mobile1" } },
 };

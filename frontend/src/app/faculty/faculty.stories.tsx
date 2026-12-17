@@ -21,9 +21,5 @@ export const Default: Story = {};
  * (md:grid-cols-2 lg:grid-cols-3)
  */
 export const Mobile: Story = {
-  parameters: {
-    viewport: {
-      defaultViewport: "mobile1",
-    },
-  },
+  globals: { viewport: { value: "mobile1" } },
 };
