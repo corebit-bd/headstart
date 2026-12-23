@@ -18,6 +18,11 @@ updates:
         patterns:
           - "vitest*"
           - "@vitest/*"
+      storybook:
+        patterns:
+          - "storybook"
+          - "@storybook/*"
+          - "@chromatic-com/storybook"
     commit-message:
       prefix: "chore/upgrade/frontend"
 
