@@ -1,5 +1,4 @@
-// frontend/src/app/life-at-headstart/__stories__/page.stories.tsx
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 import LifeAtHeadStartPage from "../page";
 
 const meta: Meta<typeof LifeAtHeadStartPage> = {
