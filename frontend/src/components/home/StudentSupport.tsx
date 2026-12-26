@@ -1,12 +1,10 @@
-import React from 'react';
-
 export default function StudentSupport() {
   return (
     <section 
-      className="py-[48px] md:py-[64px] bg-brand-grey-1000 text-[#0d0d0d] px-4 md:px-16"
+      className="py-12 md:py-16 bg-brand-grey-1000 text-[#0d0d0d] px-4 md:px-16"
       aria-labelledby="support-heading"
     >
-      <div className="max-w-[1200px] mx-auto text-center">
+      <div className="max-w-300 mx-auto text-center">
         {/* Title */}
         <h2 
           id="support-heading" 
