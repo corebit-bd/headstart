@@ -34,7 +34,14 @@ describe("StudentSupport Component", () => {
     const section = container.querySelector("section");
 
     expect(section).toBeInTheDocument();
-    expect(section).toHaveClass("bg-brand-grey-1000", "py-[48px]", "text-[#0d0d0d]");
+    expect(section).toHaveClass(
+      "bg-brand-grey-1000",
+      "text-[#0d0d0d]",
+      "py-12",
+      "md:py-16",
+      "px-4",
+      "md:px-16"
+    );    
     expect(section).toHaveAttribute("aria-labelledby", "support-heading");
   });
 
